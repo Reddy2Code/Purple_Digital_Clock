@@ -1,0 +1,149 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Page */
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e1038, #512b81, #9270c9);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+/* Header */
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #e0d2ff;
+    font-size: 16px;
+}
+
+/* Clock and Stopwatch Cards */
+.clock-section,
+.stopwatch-section {
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 22px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Section Headings */
+h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #eadfff;
+}
+
+/* Clock Display */
+#clock,
+#stopwatch {
+    font-size: 55px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin: 20px 0;
+    color: #ffffff;
+}
+
+/* Date */
+#date {
+    color: #e0d2ff;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+button {
+    border: none;
+    border-radius: 25px;
+    padding: 12px 22px;
+    margin: 5px;
+    background: #e3d2ff;
+    color: #35145d;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    color: #e0d2ff;
+}
+
+footer p {
+    margin-top: 12px;
+}
+
+/* Light Theme */
+body.light-theme {
+    background: linear-gradient(135deg, #f5edff, #d9c4ff, #b99ae8);
+    color: #35145d;
+}
+
+body.light-theme .clock-section,
+body.light-theme .stopwatch-section {
+    background: rgba(255, 255, 255, 0.55);
+    border-color: rgba(100, 60, 150, 0.2);
+}
+
+body.light-theme h2,
+body.light-theme #clock,
+body.light-theme #stopwatch {
+    color: #35145d;
+}
+
+body.light-theme header p,
+body.light-theme #date,
+body.light-theme footer {
+    color: #68448f;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+
+    #clock,
+    #stopwatch {
+        font-size: 36px;
+        letter-spacing: 2px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .clock-section,
+    .stopwatch-section {
+        padding: 22px 12px;
+    }
+}
